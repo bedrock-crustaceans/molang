@@ -1,5 +1,6 @@
 debug
 target
+/.idea
 
 # rustfmt backups
 **/*.rs.bk
